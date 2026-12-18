@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good morning, I'm IvorySprocket96 🌊
 
-<!--
-**IvorySprocket96/IvorySprocket96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Breaking things in a test environment
 
-Here are some ideas to get you started:
+Sup, I'm a computer engineering student. Native Slovak, fluent Hebrew. Enjoys skiing and cats.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Quick intro:** Researcher · JavaScript & React.
+
+**Off-screen:** Loves espresso. Will happily debate editor themes.
+
+**Things I build with:** Python & pandas, Kotlin, Python, Perl, JavaScript, Python & SQL
+
+**Languages:** Learning Indonesian
